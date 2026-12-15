@@ -1,0 +1,37 @@
+{
+  "name": "mini-world-threejs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "prisma generate && tsc -p server && vite build",
+    "preview": "vite preview",
+    "start": "npm run build && node server/start.mjs"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.2.12",
+    "@nestjs/core": "^11.2.12",
+    "@nestjs/platform-express": "^11.2.12",
+    "@prisma/client": "^6.19.3",
+    "@tiptap/extension-image": "^3.35.2",
+    "@tiptap/react": "^3.35.2",
+    "@tiptap/starter-kit": "^3.35.2",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "sanitize-html": "^2.18.2",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/sanitize-html": "^2.16.2",
+    "prisma": "^6.19.3",
+    "typescript": "^5.9.3"
+  }
+}

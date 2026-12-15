@@ -1,0 +1,23 @@
+[
+  {
+    "title": "工作桌",
+    "medium": "交互场景",
+    "summary": "一张桌子、一面线索墙，以及一间可以慢慢探索的房间。",
+    "description": ["工作桌是这个网站的入口。观察者可以拖动视角，靠近桌面的物件，再从电脑进入作品列表。", "画面用分层的灰阶区分墙面与家具。档案板上的红线连接纸张，也把视线从桌面引向墙上。"],
+    "image": "/content/desk.webp",
+    "alt": "工作桌场景的阶段预览",
+    "demo": "/",
+    "github": "https://github.com/mrdoob/three.js",
+    "githubLabel": "渲染引擎 · GitHub"
+  },
+  {
+    "title": "十二枚胶囊",
+    "medium": "三维物件",
+    "summary": "十二个不同姿态的小人，收进同一张挂在墙上的药板。",
+    "description": ["胶囊以四列三行排列。透明外壳里，有人在读书，有人在奔跑，也有人抬头仰望。", "下面的短片从整张药板移向其中的细节。也可以打开在线演示，自由调整观察角度。"],
+    "image": "/content/capsules.webp",
+    "alt": "立体胶囊药板与其中的十二个小人",
+    "video": "/content/capsules.webm",
+    "demo": "/?view=calendar"
+  }
+]

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>工作桌 · 3D 预览</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; font: 15px/1.5 system-ui,sans-serif; color: #fff; background: #fff }
+    canvas { display: block; width: 100vw; height: 100dvh; touch-action: none; cursor: grab }
+    canvas:active { cursor: grabbing }
+    aside { position: fixed; bottom: 1rem; left: 50%; transform: translateX(-50%); width: max-content; max-width: 94vw; background: #080808; border-left: 4px solid #852334; padding: .55rem .85rem; display: flex; align-items: center; gap: .8rem }
+    button { border: 1px solid #aaa; background: #eee; color: #171717; font: inherit; padding: .3rem .65rem; white-space: nowrap; cursor: pointer }
+  </style>
+</head>
+<body>
+  <canvas tabindex="0" aria-label="工作桌三维模型，按回车打开电脑作品"></canvas>
+  <span id="object-name" hidden></span>
+  <aside><span role="status">正在加载工作桌…</span><button type="button" disabled>复位视角</button></aside>
+  <dialog id="content-panel" aria-label="个人项目与作品">
+    <header>
+      <button class="list-back" type="button" hidden></button>
+      <button data-close type="button" autofocus>返回工作桌 <span aria-hidden="true">×</span></button>
+    </header>
+    <main></main>
+  </dialog>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

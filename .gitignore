@@ -1,0 +1,9 @@
+node_modules/
+dist/
+backups/
+.local/
+.env
+server-build/
+.exit-work/
+# Blender 自动备份
+*.blend[0-9]*
